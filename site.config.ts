@@ -13,6 +13,6 @@ export const site: SiteConfig = {
   description: "مقاله‌ها و تمرین‌های مرتباط با سئو",
   url: "https://seo-ino.github.io",
   author: "تیم سئو اینو",
-  gaId: "GTM-TD56R526",
+  gaId: "G-11RRTT92NC",
   googleVerification: "XATTDDBgjIHFf0rof60yQnoqbWtYbVHMbGvguEJHkG4",
 };
