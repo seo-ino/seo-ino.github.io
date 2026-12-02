@@ -1,11 +1,12 @@
 import { site } from '@/site.config';
+import Image from 'next/image';
 
 export default function Footer() {
   return (
     <footer className="site-footer">
-      <div className="wrap">
+      <section className="wrap">
         <p>{site.name} — {site.description}</p>
-      </div>
+      </section>
     </footer>
   );
 }

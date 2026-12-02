@@ -10,7 +10,7 @@ export type SiteConfig = {
 
 export const site: SiteConfig = {
   name: "SEOINO",
-  description: "مقاله‌ها و تمرین‌های مرتباط با سئو",
+  description: "مقاله‌ها و تمرین‌های مرتبط با سئو",
   url: "https://seo-ino.github.io",
   author: "تیم سئو اینو",
   gaId: "G-11RRTT92NC",
