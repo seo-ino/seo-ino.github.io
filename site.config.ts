@@ -14,5 +14,5 @@ export const site: SiteConfig = {
   url: "https://seo-ino.github.io",
   author: "تیم سئو اینو",
   gaId: "",
-  googleVerification: "",
+  googleVerification: "XATTDDBgjIHFf0rof60yQnoqbWtYbVHMbGvguEJHkG4",
 };
