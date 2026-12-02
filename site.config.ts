@@ -9,10 +9,10 @@ export type SiteConfig = {
 };
 
 export const site: SiteConfig = {
-  name: "سئو اینو",
-  description: "آموزش سئو از صفر، همراه با تمرین عملی روی یک سایت واقعی.",
+  name: "SEOINO",
+  description: "مقاله‌ها و تمرین‌های مرتباط با سئو",
   url: "https://seo-ino.github.io",
   author: "تیم سئو اینو",
-  gaId: "G-TZ1REF4SVJ",
-  googleVerification: "XATTDDBgjIHFf0rof60yQnoqbWtYbVHMbGvguEJHkG4",
+  gaId: "",
+  googleVerification: "",
 };
