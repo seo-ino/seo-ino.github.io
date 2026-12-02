@@ -13,6 +13,6 @@ export const site: SiteConfig = {
   description: "آموزش سئو از صفر، همراه با تمرین عملی روی یک سایت واقعی.",
   url: "https://seo-ino.github.io",
   author: "تیم سئو اینو",
-  gaId: "",
+  gaId: "G-Q3VVB2GXTZ",
   googleVerification: "XATTDDBgjIHFf0rof60yQnoqbWtYbVHMbGvguEJHkG4",
 };
