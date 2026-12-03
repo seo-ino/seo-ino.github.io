@@ -16,3 +16,10 @@ export const site: SiteConfig = {
   gaId: "G-11RRTT92NC",
   googleVerification: "XATTDDBgjIHFf0rof60yQnoqbWtYbVHMbGvguEJHkG4",
 };
+
+giscus: {
+  repo: 'seo-ino/seo-ino.github.io',
+  repoId: 'R_kgDOWEBBJA',
+  category: 'Announcements',
+  categoryId: 'DIC_kwDOWEBBJM4DMkQb',
+},
