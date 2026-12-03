@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { site } from '@/site.config';
 import { formatDate, getAllPosts, getPost } from '@/lib/posts';
+import Comments from '@/components/Comments';
 
 type Props = { params: { slug: string } };
 
