@@ -267,3 +267,11 @@ main.wrap {
 .site-footer p {
   margin: 0;
 }
+html { scroll-behavior: smooth; }
+.toc { border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.25rem; margin: 0 0 2rem; }
+.toc-title { margin: 0 0 0.5rem; font-weight: 800; }
+.toc ul { list-style: none; margin: 0; padding: 0; }
+.toc li { line-height: 1.9; }
+.toc .toc-sub { padding-inline-start: 1.25rem; font-size: 0.95rem; }
+.toc a { text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
