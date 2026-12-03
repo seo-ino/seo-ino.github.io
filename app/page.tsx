@@ -14,7 +14,7 @@ export default function HomePage() {
   return (
     <>
       <section className="hero">
-        <h1>سئواینو</h1>
+        <h1>سئو اینو</h1>
         <p>{site.description}</p>
       </section>
       <section aria-labelledby="latest">
