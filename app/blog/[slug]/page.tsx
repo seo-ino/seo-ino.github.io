@@ -67,6 +67,7 @@ export default async function PostPage({ params }: Props) {
         </p>
       </header>
       <div className="prose" dangerouslySetInnerHTML={{ __html: post.html }} />
+      <Comments />
     </article>
   );
 }
