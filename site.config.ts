@@ -6,6 +6,7 @@ export type SiteConfig = {
   author: string;
   gaId: string; // مثلاً G-XXXXXXXXXX (اختیاری)
   googleVerification: string; // کد تأیید سرچ کنسول (اختیاری)
+  giscus: { repo: string; repoId: string; category: string; categoryId: string };
 };
 
 export const site: SiteConfig = {
@@ -15,11 +16,10 @@ export const site: SiteConfig = {
   author: "تیم سئو اینو",
   gaId: "G-11RRTT92NC",
   googleVerification: "XATTDDBgjIHFf0rof60yQnoqbWtYbVHMbGvguEJHkG4",
+  giscus: {
+    repo: "seo-ino/seo-ino.github.io",
+    repoId: "R_kgDOWEBBJA",
+    category: "Announcements",
+    categoryId: "DIC_kwDOWEBBJM4DMkQb",
+  },
 };
-
-giscus: {
-  repo: 'seo-ino/seo-ino.github.io',
-  repoId: 'R_kgDOWEBBJA',
-  category: 'Announcements',
-  categoryId: 'DIC_kwDOWEBBJM4DMkQb',
-},
