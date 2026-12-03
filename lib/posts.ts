@@ -19,7 +19,8 @@ export type PostMeta = {
   updated?: string;
 };
 
-export type Post = PostMeta & { html: string };
+export type TocItem = { id: string; text: string; level: 2 | 3 };
+export type Post = PostMeta & { html: string; toc: TocItem[] };
 
 function toDateString(value: unknown, field: string, file: string): string {
   if (value instanceof Date) return value.toISOString().slice(0, 10);
@@ -67,6 +68,23 @@ export function getAllPosts(): PostMeta[] {
     .map((p) => p.meta)
     .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
 }
+function extractToc(html: string): TocItem[] {
+  const items: TocItem[] = [];
+  const re = /<h([23]) id="([^"]+)">([\s\S]*?)<\/h\1>/g;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(html)) !== null) {
+    const text = m[3]
+      .replace(/<[^>]+>/g, '')
+      .replace(/&amp;/g, '&')
+      .replace(/&lt;/g, '<')
+      .replace(/&gt;/g, '>')
+      .replace(/&quot;/g, '"')
+      .replace(/&#x27;|&#39;/g, "'")
+      .trim();
+    items.push({ id: m[2], text, level: m[1] === '2' ? 2 : 3 });
+  }
+  return items;
+}
 
 export async function getPost(slug: string): Promise<Post | null> {
   const fileName = `${slug}.md`;
@@ -80,7 +98,8 @@ export async function getPost(slug: string): Promise<Post | null> {
     .use(rehypeSlug)
     .use(rehypeStringify)
     .process(content);
-  return { ...meta, html: String(file) };
+ const html = String(file);
+return { ...meta, html, toc: extractToc(html) };
 }
 
 export function formatDate(date: string): string {
