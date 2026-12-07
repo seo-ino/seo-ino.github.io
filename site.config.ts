@@ -15,8 +15,9 @@ export type SiteConfig = {
 };
 
 export const site: SiteConfig = {
-  name: "SEOINO |  یادگیری رایگان و عملی سئو با تمرین",
-  description: "یادگیری سئو بااستفاده از تمرین‌های کاربردی",
+  name: "SEOINO |  یادگیری سئو با تمرین؛ بستری رایگان برای مبتدی‌ها ",
+  description:
+    "یک سایت رایگان بسازید. به سرچ کنسول و گوگل آنالیتیکس وصل کنید و تکنیک‌های سئو را به صورت عملی پیاده‌سازی کنید. برای شروع کلیک کنید",
   url: "https://seo-ino.github.io",
   author: "تیم سئو اینو",
   gaId: "G-11RRTT92NC",

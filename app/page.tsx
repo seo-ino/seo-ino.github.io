@@ -14,8 +14,11 @@ export default function HomePage() {
   return (
     <>
       <section className="hero">
-        <h1>سئو اینو</h1>
-        <p>{site.description}</p>
+        <h1>
+          <span className='title'>سئو-اینو </span>
+          <span>یادگیری رایگان و عملی سئو  </span>
+        </h1>
+        <p>یک سایت رایگان بسازید. به سرچ کنسول و گوگل آنالیتیکس وصل کنید و تکنیک‌های سئو را به صورت عملی پیاده‌سازی کنید.</p>
       </section>
       <section aria-labelledby="latest">
         <h2 id="latest" className="section-title">آخرین مقالات</h2>

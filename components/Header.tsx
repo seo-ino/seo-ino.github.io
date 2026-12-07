@@ -11,7 +11,7 @@ export default function Header() {
           <Link href="/blog/">مقالات</Link>
         </nav>
         <Link href="/" className="brand">
-          {site.name}
+          <p>SEOINO</p>
           <Image src="./logo-icon.svg" alt='seo-ino logo' width={30} height={30} className='logo' />
         </Link>
       </div>
