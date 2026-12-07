@@ -6,12 +6,17 @@ export type SiteConfig = {
   author: string;
   gaId: string; // مثلاً G-XXXXXXXXXX (اختیاری)
   googleVerification: string; // کد تأیید سرچ کنسول (اختیاری)
-  giscus: { repo: string; repoId: string; category: string; categoryId: string };
+  giscus: {
+    repo: string;
+    repoId: string;
+    category: string;
+    categoryId: string;
+  };
 };
 
 export const site: SiteConfig = {
-  name: "SEOINO",
-  description: "مقاله‌ها و تمرین‌های مرتبط با سئو",
+  name: "SEOINO |  یادگیری رایگان و عملی سئو با تمرین",
+  description: "یادگیری سئو بااستفاده از تمرین‌های کاربردی",
   url: "https://seo-ino.github.io",
   author: "تیم سئو اینو",
   gaId: "G-11RRTT92NC",
