@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { site } from '@/site.config';
 import { formatDate, getAllPosts, getPost } from '@/lib/posts';
 import Comments from '@/components/Comments';
+import Breadcrumbs from '@/components/Breadcrumbs';
 
 type Props = { params: { slug: string } };
 
@@ -50,6 +51,13 @@ export default async function PostPage({ params }: Props) {
 
   return (
     <article>
+      <Breadcrumbs
+        items={[
+          { name: 'خانه', href: '/' },
+          { name: 'مقالات', href: '/blog/' },
+          { name: post.title, href: `/blog/${post.slug}/` },
+        ]}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -67,17 +75,17 @@ export default async function PostPage({ params }: Props) {
         </p>
       </header>
       {post.toc.filter((i) => i.level === 2).length >= 3 && (
-  <nav className="toc" aria-label="فهرست مطالب">
-    <p className="toc-title">فهرست مطالب</p>
-    <ul>
-      {post.toc.map((item) => (
-        <li key={item.id} className={item.level === 3 ? 'toc-sub' : undefined}>
-          <a href={`#${item.id}`}>{item.text}</a>
-        </li>
-      ))}
-    </ul>
-  </nav>
-)}
+        <nav className="toc" aria-label="فهرست مطالب">
+          <p className="toc-title">فهرست مطالب</p>
+          <ul>
+            {post.toc.map((item) => (
+              <li key={item.id} className={item.level === 3 ? 'toc-sub' : undefined}>
+                <a href={`#${item.id}`}>{item.text}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
       <div className="prose" dangerouslySetInnerHTML={{ __html: post.html }} />
       <Comments />
     </article>
