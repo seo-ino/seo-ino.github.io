@@ -47,6 +47,7 @@ export default async function PostPage({ params }: Props) {
     inLanguage: 'fa',
     author: { '@type': 'Person', name: site.author },
     mainEntityOfPage: `${site.url}/blog/${post.slug}/`,
+    publisher: { '@id': `${site.url}/#organization` },
   };
 
   return (

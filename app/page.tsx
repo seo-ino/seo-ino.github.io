@@ -11,6 +11,25 @@ export const metadata: Metadata = {
 }
 export default function HomePage() {
   const posts = getAllPosts().slice(0, 6);
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': `${site.url}/#website`,
+        url: `${site.url}/`,
+        name: site.name,
+        description: site.description,
+        inLanguage: 'fa',
+      },
+      {
+        '@type': 'Organization',
+        '@id': `${site.url}/#organization`,
+        name: site.name,
+        url: `${site.url}/`,
+      },
+    ],
+  };
   return (
     <>
       <section className="hero">
@@ -27,6 +46,12 @@ export default function HomePage() {
           <Link href="/blog/">همه‌ی مقالات</Link>
         </p>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c'),
+        }}
+      />
     </>
   );
 }
