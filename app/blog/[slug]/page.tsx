@@ -6,6 +6,7 @@ import Comments from '@/components/Comments';
 import Breadcrumbs from '@/components/Breadcrumbs';
 
 type Props = { params: { slug: string } };
+const toIso = (date: string) => `${date}T00:00:00+03:30`;
 
 export const dynamicParams = false;
 
@@ -27,8 +28,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: post.description,
       url,
       locale: 'fa_IR',
-      publishedTime: post.date,
-      modifiedTime: post.updated ?? post.date,
+      publishedTime: toIso(post.date),
+      modifiedTime: toIso(post.updated ?? post.date),
+      images: [post.image ?? '/images/default-cover.jpg'],
     },
   };
 }
@@ -42,12 +44,13 @@ export default async function PostPage({ params }: Props) {
     '@type': 'Article',
     headline: post.title,
     description: post.description,
-    datePublished: post.date,
-    dateModified: post.updated ?? post.date,
+    image: [`${site.url}${post.image ?? '/images/default-cover.jpg'}`],
+    datePublished: toIso(post.date),
+    dateModified: toIso(post.updated ?? post.date),
     inLanguage: 'fa',
-    author: { '@type': 'Person', name: site.author },
-    mainEntityOfPage: `${site.url}/blog/${post.slug}/`,
+    author: { '@type': 'Person', name: site.author, url: site.url },
     publisher: { '@id': `${site.url}/#organization` },
+    mainEntityOfPage: `${site.url}/blog/${post.slug}/`,
   };
 
   return (
