@@ -12,8 +12,7 @@ export default function Header() {
         </nav>
         <Link href="/" className="brand">
           <p>SEOINO</p>
-          <Image src="./logo-icon.svg" alt='seo-ino logo' width={30} height={30} className='logo' />
-        </Link>
+          <img src="/logo-icon.svg" alt="seo-ino logo" width={30} height={30} className="logo" />        </Link>
       </div>
     </header>
   );
