@@ -13,7 +13,7 @@ date: 2026-12-06
 
 برای شروع کار به سایت [Google Search Console](https://search.google.com/search-console/about) برید و روی گزینه **Start now** کلیک کنید.
 
-![صفحه شروع Google Search Console و دکمه Add a website](/images/gsc-start-page.jpg)
+![صفحه شروع Google Search Console و دکمه Add a website](/images/gsc-start-page.webp)
 
 این صفحه برای شما میاد و ازتون می‌خواد یک وب‌سایت برای شروع کار معرفی کنید. روی گزینه **Add a website** کلیک کنید تا برید مرحله بعد. بعد از کلیک، یک پنجره براتون نمایش داده می‌شه که ازتون می‌خواد روش ثبت سایت رو انتخاب کنید. ما روش **URL prefix** رو انتخاب می‌کنیم، چون سایت‌هایی که با گیت‌هاب پیج ساخته شدن دسترسی به DNS ندارن. URL سایتتون رو وارد کنید و روی **Continue** کلیک کنید.
 
@@ -25,13 +25,13 @@ date: 2026-12-06
 
 توی این مرحله باید فایلی رو که گوگل سرچ کنسول بهمون می‌ده دانلود کنیم و داخل پوشه `public` سایت‌مون آپلود کنیم.
 
-![دانلود فایل HTML تأیید مالکیت در سرچ کنسول](/images/gsc-verify-ownership-html.jpg)
+![دانلود فایل HTML تأیید مالکیت در سرچ کنسول](/images/gsc-verify-ownership-html.webp)
 
 ### ساخت پوشه public و آپلود فایل
 
 پروژه ما پوشه `public` نداره؛ اول باید اون رو بسازیم و بعد فایل رو اونجا آپلود کنیم. برای ساخت پوشه، به گیت‌هاب برید و ریپازیتوری سایت‌تون رو انتخاب کنید. مطمئن بشید که توی ریشه‌ی (root) سایت هستید و روی دکمه **Add file** و بعد **Create new file** کلیک کنید.
 
-![منوی Add file و گزینه Create new file در گیت‌هاب](/images/github-add-file-create-new-file.jpg)
+![منوی Add file و گزینه Create new file در گیت‌هاب](/images/github-add-file-create-new-file.webp)
 
 توی صفحه‌ی جدید، بالای صفحه باید اسم پوشه (`public`) و بعد اسم فایلی رو که GSC بهمون داده بنویسیم، با این فرمت:
 
@@ -41,15 +41,15 @@ public/googlexxxxxxx.html
 
 به‌جای `x`ها اسم فایل خودتون رو بذارید، همون اسمی که گوگل براتون ساخته (توی مرحله‌ی **Verify ownership** اسم فایل مشخصه). برای اینکه راحت‌تر اسم فایل رو کپی کنید، فایل رو دانلود کنید، توی مرورگر باز کنید و از قسمت آدرس، اسمش رو کپی کنید.
 
-![کپی کردن اسم فایل تأیید از نوار آدرس مرورگر](/images/gsc-verification-file-name.jpg)
+![کپی کردن اسم فایل تأیید از نوار آدرس مرورگر](/images/gsc-verification-file-name.webp)
 
 بعد از کپی کردن، اسم فایل رو با همون فرمت بالا بنویسید. با این کار اول پوشه `public` ساخته می‌شه و داخلش یک فایل خالی با اسمی که گذاشتید ایجاد می‌شه.
 
-![ساخت فایل تأیید داخل پوشه public در گیت‌هاب](/images/github-create-public-file.jpg)
+![ساخت فایل تأیید داخل پوشه public در گیت‌هاب](/images/github-create-public-file.webp)
 
 فایلی که دانلود کردید رو با Notepad باز کنید تا محتوای داخلش رو ببینید. کل محتوای فایل رو کپی کنید، توی فایل جدیدی که ساختید پیست کنید و بعد دکمه **Commit changes** رو بزنید. حالا اگه دوباره به ریشه‌ی سایت‌تون برید، یک پوشه به اسم `public` می‌بینید که داخلش یک فایل با اسمی که ساختید وجود داره.
 
-![پوشه public و فایل تأیید مالکیت داخل ریپازیتوری](/images/github-public-folder-file.jpg)
+![پوشه public و فایل تأیید مالکیت داخل ریپازیتوری](/images/github-public-folder-file.webp)
 
 ### تأیید (Verify) سایت در گوگل سرچ کنسول
 
@@ -57,7 +57,7 @@ public/googlexxxxxxx.html
 
 به سایت گوگل سرچ کنسول برگردید و در قسمت **Recommended verification method** روی **Verify** کلیک کنید و بعد دکمه **Done** رو بزنید. صبر کنید تا پیام تأیید (Verified) از سمت گوگل براتون نمایش داده بشه.
 
-![پیام Ownership auto verified در سرچ کنسول](/images/gsc-ownership-verified.jpg)
+![پیام Ownership auto verified در سرچ کنسول](/images/gsc-ownership-verified.webp)
 
 این مرحله ممکنه زمان‌بر باشه و اول سایت تأیید نشه. اگه این اتفاق افتاد، اول به گیت‌هاب برید و بررسی کنید که مراحل رو درست انجام دادید، فایل و پوشه درست ایجاد شدن و دیپلوی با موفقیت انجام شده. اگه همه‌ی این‌ها درست باشه، بعد از چند دقیقه تأیید از سمت گوگل انجام می‌شه.
 
@@ -65,7 +65,7 @@ public/googlexxxxxxx.html
 
 برای اینکه بررسی کنیم سایت ما درست ثبت شده و به پنل سرچ کنسول دسترسی داریم، بعد از تأیید سایت روی دکمه **Go to property** کلیک کنید تا به پنل مدیریت سایت‌تون توی سرچ کنسول برید. بعد از پنل سمت چپ روی **Settings** کلیک کنید. اگه مثل تصویر زیر مالکیت شما تأیید شده بود، یعنی اتصال درست انجام شده.
 
-![بخش Settings سرچ کنسول و وضعیت تأیید مالکیت](/images/gsc-settings-ownership.jpg)
+![بخش Settings سرچ کنسول و وضعیت تأیید مالکیت](/images/gsc-settings-ownership.webp)
 
 ### ارسال Sitemap
 
@@ -77,7 +77,7 @@ https://yourdomain.io/sitemap.xml
 
 به این آدرس از سایت‌تون برید تا سایت‌مپ رو ببینید. بعد آدرسش رو توی سرچ کنسول وارد کنید و صبر کنید تا گوگل ثبتش کنه.
 
-![نمونه فایل sitemap.xml سایت](/images/sitemap-xml.jpg)
+![نمونه فایل sitemap.xml سایت](/images/sitemap-xml.webp)
 
 ## اتصال سایت به Google Analytics 4
 
@@ -91,11 +91,11 @@ https://yourdomain.io/sitemap.xml
 
 بعدش گوگل می‌پرسه می‌خواید چه پلتفرمی رو وصل کنید. گزینه‌ی **Web** رو انتخاب کنید. آدرس سایتتون رو همراه `https://` وارد کنید و یه اسم دلخواه برای استریم بذارید. برای تأیید روی **Create** کلیک کنید.
 
-![ساخت Web data stream در گوگل آنالیتیکس](/images/ga4-data-stream-setup.jpg)
+![ساخت Web data stream در گوگل آنالیتیکس](/images/ga4-data-stream-setup.webp)
 
 توی صفحه نمایش داده شده روی اسم سایت‌تون کلیک کنید تا جزئیات استریم رو ببینید. یه **Measurement ID** می‌بینید که شبیه `G-XXXXXXXXXX` هست. اون رو کپی کنید.
 
-![Measurement ID در جزئیات استریم گوگل آنالیتیکس](/images/ga4-measurement-id.jpg)
+![Measurement ID در جزئیات استریم گوگل آنالیتیکس](/images/ga4-measurement-id.webp)
 
 ### نصب GA4 در Next.js
 
@@ -105,7 +105,7 @@ https://yourdomain.io/sitemap.xml
 
 ۱. توی ریشه‌ی سایت روی فایل `package.json` کلیک کنید.
 
-![فایل package.json در ریشه‌ی ریپازیتوری](/images/github-root-package-json.jpg)
+![فایل package.json در ریشه‌ی ریپازیتوری](/images/github-root-package-json.webp)
 
 ۲. روی آیکون مداد (**Edit this file**) بالا سمت راست فایل بزنید.
 
@@ -115,7 +115,7 @@ https://yourdomain.io/sitemap.xml
 "@next/third-parties": "latest",
 ```
 
-![اضافه کردن پکیج next/third-parties در بخش dependencies](/images/package-json-third-parties.jpg)
+![اضافه کردن پکیج next/third-parties در بخش dependencies](/images/package-json-third-parties.webp)
 
 فقط خط `@next/third-parties` رو اضافه کنید و بقیه‌ی خط‌ها رو دست نزنید. حواستون به **کاما** باشه. همه‌ی خط‌ها به جز آخری باید آخرشون کاما داشته باشن.
 
@@ -141,7 +141,7 @@ import { GoogleAnalytics } from '@next/third-parties/google'
 
 به‌جای `G-XXXXXXXXXX` شناسه‌ی خودتون رو بذارید. در نهایت فایلتون باید چیزی شبیه این بشه:
 
-![فایل layout با کامپوننت GoogleAnalytics](/images/layout-google-analytics.jpg)
+![فایل layout با کامپوننت GoogleAnalytics](/images/layout-google-analytics.webp)
 
 اگه فایلتون از قبل فونت، `metadata` یا کامپوننت‌های دیگه‌ای داره، اون‌ها رو پاک نکنید و فقط همین دو خط رو اضافه کنید.
 
@@ -153,7 +153,7 @@ import { GoogleAnalytics } from '@next/third-parties/google'
 
 قبل از تست حتماً ad blocker مرورگرتون رو خاموش کنید، چون خیلی از اون‌ها اسکریپت آنالیتیکس رو مسدود می‌کنن. اگه می‌خواید مطمئن‌تر باشید، سایت رو توی پنجره‌ی ناشناس (Incognito) هم باز کنید.
 
-![گزارش Realtime در گوگل آنالیتیکس](/images/ga4-realtime-report.jpg)
+![گزارش Realtime در گوگل آنالیتیکس](/images/ga4-realtime-report.webp)
 
 ## اتصال GA4 به سرچ کنسول
 
@@ -163,7 +163,7 @@ import { GoogleAnalytics } from '@next/third-parties/google'
 
 ۲. توی ستون Property روی **Product links ← Search Console links** کلیک کنید.
 
-![گزینه Search Console links در بخش Product links](/images/ga4-search-console-links.jpg)
+![گزینه Search Console links در بخش Product links](/images/ga4-search-console-links.webp)
 
 ۳. روی **Link** بزنید و بعد **Choose accounts** رو انتخاب کنید.
 
@@ -217,6 +217,6 @@ import { GoogleAnalytics } from '@next/third-parties/google'
 
 این اسکرین‌شات اولین ایمپرشن (Impression) سایت منه 😊
 
-![اولین ایمپرشن سایت در گزارش Performance سرچ کنسول](/images/gsc-first-impression.jpg)
+![اولین ایمپرشن سایت در گزارش Performance سرچ کنسول](/images/gsc-first-impression.webp)
 
 شما هم اگه دوست داشتید، اولین ایمپرشن سایت‌تون رو توی کامنت‌ها برام بنویسید. اگه هم سوال یا نظری داشتید، همون‌جا بنویسید؛ تلاش می‌کنم زود جواب بدم.
