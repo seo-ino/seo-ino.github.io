@@ -340,3 +340,53 @@ html {
   white-space: nowrap;
   color: var(--ink);
 }
+
+.post-nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 3rem 0 0;
+}
+.post-nav-link {
+  display: grid;
+  gap: 0.25rem;
+  align-content: start;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s;
+}
+.post-nav-link:hover {
+  border-color: var(--accent);
+}
+.post-nav-link.prev {
+  grid-column: 1;
+  text-align: start;
+}
+.post-nav-link.next {
+  grid-column: 2;
+  text-align: end;
+}
+.post-nav-label {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.post-nav-title {
+  font-weight: 800;
+  line-height: 1.7;
+  color: var(--ink);
+}
+.post-nav-link:hover .post-nav-title {
+  color: var(--accent);
+}
+@media (max-width: 40rem) {
+  .post-nav {
+    grid-template-columns: 1fr;
+  }
+  .post-nav-link.prev,
+  .post-nav-link.next {
+    grid-column: 1;
+  }
+}

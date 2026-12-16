@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { site } from '@/site.config';
-import { formatDate, getAllPosts, getPost } from '@/lib/posts';
+import { formatDate, getAllPosts, getPost, getAdjacentPosts } from '@/lib/posts';
 import Comments from '@/components/Comments';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import PostNav from '@/components/PostNav';
 
 type Props = { params: { slug: string } };
 const toIso = (date: string) => `${date}T00:00:00+03:30`;
@@ -38,6 +39,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function PostPage({ params }: Props) {
   const post = await getPost(params.slug);
   if (!post) notFound();
+  const { newer, older } = getAdjacentPosts(post.slug);
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -91,6 +93,7 @@ export default async function PostPage({ params }: Props) {
         </nav>
       )}
       <div className="prose" dangerouslySetInnerHTML={{ __html: post.html }} />
+      <PostNav prev={older} next={newer} />
       <Comments />
     </article>
   );

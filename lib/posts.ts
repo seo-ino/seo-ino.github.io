@@ -119,3 +119,16 @@ export function formatDate(date: string): string {
     timeZone: "UTC",
   }).format(new Date(`${date}T00:00:00Z`));
 }
+
+export function getAdjacentPosts(slug: string): {
+  newer: PostMeta | null;
+  older: PostMeta | null;
+} {
+  const posts = getAllPosts(); // از جدید به قدیم مرتب شده
+  const i = posts.findIndex((p) => p.slug === slug);
+  if (i === -1) return { newer: null, older: null };
+  return {
+    newer: i > 0 ? posts[i - 1] : null,
+    older: i < posts.length - 1 ? posts[i + 1] : null,
+  };
+}
